@@ -1,0 +1,14 @@
+.userList__person {
+    list-style: none;
+    text-align: start;
+    padding: 5px;
+    border: 1px solid whitesmoke;
+    background-color: rgb(43, 226, 226);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.userList__selected {
+    background-color: yellowgreen;
+}
