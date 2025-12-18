@@ -22,7 +22,7 @@ type DetailsProps = {
 export function Details({ user }: DetailsProps) {
     return (
         <div className='details'>
-            <div>
+            <div key={user.id}>
                 <img src={user.avatar} onError={(e) => { 
                         e.currentTarget.src = defaultAvatar;
                     }} width={256}/>

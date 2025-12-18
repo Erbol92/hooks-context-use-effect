@@ -53,7 +53,6 @@ function App() {
               setLoading(false);
           }
       };
-
       setTimeout(()=>fetchUserDetails(), 500);
     }
 
